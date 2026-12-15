@@ -1,0 +1,6 @@
+# Words of the paint program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+# No icon files here; icon names (freedesktop) are added with the first command that needs one.
+paint-title = FreeSynergy Paint
+menu-picture = Picture
+paint-empty-title = No pictures yet
+paint-empty-text = A picture you make or receive shows up here.
