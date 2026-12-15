@@ -7,7 +7,7 @@ schema = 2
 name = "paint"
 version = "0.0.1"
 skeleton = "0.1.0"
-capability = "pictures"
+capability = "picture"
 categories = ["Graphics", "Photography"]
 summary = { en = "Pictures and photos", de = "Bilder und Fotos" }
 description = { en = "Look at your pictures and photos, one at a time or as a gallery.", de = "Eigene Bilder und Fotos ansehen, einzeln oder als Galerie." }
