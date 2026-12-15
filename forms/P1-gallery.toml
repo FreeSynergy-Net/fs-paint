@@ -77,3 +77,41 @@ view = "gallery"
 [sample]
 seed = 45
 anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+# Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
+
+[[message]]
+elem = "message:paint-title/de"
+key = "paint-title"
+lang = "de"
+text = "FreeSynergy Bilder"
+
+[[message]]
+elem = "message:paint-title/en"
+key = "paint-title"
+lang = "en"
+text = "FreeSynergy Paint"
+
+[[message]]
+elem = "message:paint-empty-title/de"
+key = "paint-empty-title"
+lang = "de"
+text = "Noch keine Bilder"
+
+[[message]]
+elem = "message:paint-empty-title/en"
+key = "paint-empty-title"
+lang = "en"
+text = "No pictures yet"
+
+[[message]]
+elem = "message:paint-empty-text/de"
+key = "paint-empty-text"
+lang = "de"
+text = "Ein Bild, das du machst oder bekommst, erscheint hier."
+
+[[message]]
+elem = "message:paint-empty-text/en"
+key = "paint-empty-text"
+lang = "en"
+text = "A picture you make or receive shows up here."
