@@ -1,5 +1,5 @@
 # Blueprint of fs-paint (schema 2). Description-only package (rule 12: a program holds descriptions only).
-# Slice P1 (15.12.2026): the gallery of pictures and ONE picture shown read-only. No brushes, layers or filters yet (P2 and later).
+# Slice P1 (picture list, 20.12.2026): the list of pictures and their facts, no image view yet. No brushes, layers or filters yet (P2 and later).
 # Paint engine, brushes, layers and filters are NOT here: they come as modules/libs behind our traits (CUT-media-broadcast-messages MB-8, c6/area-paint.md); a layer/undo model is ours, Scaffold owns undo.
 schema = 2
 
@@ -7,12 +7,22 @@ schema = 2
 name = "paint"
 version = "0.0.1"
 skeleton = "0.1.0"
+starter_min = "0.14.0"
 capability = "picture"
 categories = ["Graphics", "Photography"]
 summary = { en = "Pictures and photos", de = "Bilder und Fotos" }
-description = { en = "Look at your pictures and photos, one at a time or as a gallery.", de = "Eigene Bilder und Fotos ansehen, einzeln oder als Galerie." }
+description = { en = "A list of your pictures and their facts, no image view yet (working version).", de = "Eine Liste deiner Bilder und ihrer Daten, noch ohne Bildansicht (Arbeitsversion)." }
 
-# The pictures: module picture (repo fs-module-picture, c6 MB-2; until it is merged: branch unreviewed/pi1a-init, head becba199, interface commit only, bodies todo).
+# Fresh Cap'n Proto file id of this program, made 20.12.2026; the program has no own types and provides no fs-interfaces contract.
+[contract]
+version = "0.1"
+id = "0xc52fc5d6f332a427"
+provides = []
+
+[ci]
+release = "7c8d7706bd8bc5cdbc2d47cfa91c2b1fb4bf8153"
+
+# The pictures: module picture (repo fs-module-picture, main == v0.0.2, merged and signed).
 # Capability keys planned (PI-1c): picture.create, picture.get, picture.list, picture.update, image.attach. Slice P1 uses picture.list and picture.get only.
 # Sample data: the module ships the samples; defined once there, never copied here (card).
 [[module]]
@@ -20,17 +30,13 @@ name = "picture"
 kind = "standard"
 version = "0.0.1"
 
-# The picture view (shows one raster picture, zoom and pan): a component of fs-kernel-components. NOT BUILT YET, no rev named; card for c4.
-[[module]]
-name = "picture-view"
-kind = "component"
-version = "0.0.0"
+# The picture view (one raster picture, zoom and pan) is NOT built; P1 uses the block `detail` instead (card in CHECKLIST.md).
 
 [[type]]
 name = "Picture"
 module = "picture"
 
 [[frontend]]
-standard = "paint-gallery"
-layout = "forms/P1-gallery.toml"
+standard = "paint-pictures"
+layout = "forms/P1-pictures.toml"
 covers = "all"

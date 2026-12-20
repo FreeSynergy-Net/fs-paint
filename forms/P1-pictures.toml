@@ -1,11 +1,11 @@
-# forms description of the frontend "paint-gallery": the gallery of pictures and ONE picture shown read only.
+# forms description of the frontend "paint-pictures": the list of pictures and their facts, no image view yet (working version).
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 15.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-draw/forms/D1-drawing.toml (MB-8).
 # Commands are the keys of the module picture: picture.list, picture.get (planned in its CHECKLIST PI-1c; the module has only its interface commit).
 # Words are text objects in texts/ (en, de). Icon names never as files.
-# UNVERIFIED against the real block catalog (not run): the forms `rows` and `single-record` of the module picture do not exist yet; block "picture-view" is not built: cards in CHECKLIST.md.
+# UNVERIFIED against the real block catalog (not run): the forms `rows` and `single-record` of the module picture do not exist yet; the image view (block "picture-view") is not built, so the main place shows the block "detail" (name and facts): cards in CHECKLIST.md.
 schema = 4
 kind = "frontend"
-id = "paint-gallery"
+id = "paint-pictures"
 extends = "net.freesynergy.Paint"
 exec = "fs-forms-run"
 title = "paint-title"
@@ -54,7 +54,7 @@ source = 1
 [[page.place]]
 elem = "block:pictures/main"
 at = "main"
-block = "picture-view"
+block = "detail"
 source = 2
 
 [[page.place]]
@@ -79,7 +79,7 @@ command = "picture.create"
 
 [[view]]
 elem = "view:pictures"
-view = "gallery"
+view = "pictures"
 
 # Sample data: the sample pictures of the module picture, defined ONCE there (card); this window only points to it.
 [sample]
