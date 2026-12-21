@@ -38,3 +38,4 @@ The program is a description over `fs-module-picture` (rule 12): no code here, e
 - [ ] 21.12. Switch the paint program design to JPEG XL for pictures · Part of the draw-plan decisions.
 - [ ] 21.12. Windows smoke test for paint · Confirm the release caller builds the x86_64 installer and the smoke test starts it on Windows
 - [ ] 21.12. Paint program · Paint-like tasks go through PhotoCraft; named in the planned list
+- [ ] 21.12. Painting engine · Brushes, layers, selections, filters and undo come later; the engine goes behind our traits in a module or library, not in this repo.
