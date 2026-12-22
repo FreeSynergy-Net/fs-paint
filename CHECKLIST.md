@@ -39,3 +39,4 @@ The program is a description over `fs-module-picture` (rule 12): no code here, e
 - [ ] 21.12. Windows smoke test for paint · Confirm the release caller builds the x86_64 installer and the smoke test starts it on Windows
 - [ ] 21.12. Paint program · Paint-like tasks go through PhotoCraft; named in the planned list
 - [ ] 22.12. Sample data: the picture module ships `picture.sample` (four works without images, branch c15/picture-samples at fs-module-picture); once the fixed source is in the forms registry (owner: forms; same card as fs-draw `drawing.sample`), replace the `[sample]` block here by `[[sample.set]]` sets pointing to it
+- [x] 2026-12-22 The contract range of the forms is `picture@>=0.1.0, <0.3.0`: the old service served contract 0.1.0 and the sheet serves 0.2.0, so the earlier `<0.1.0` could never match either
