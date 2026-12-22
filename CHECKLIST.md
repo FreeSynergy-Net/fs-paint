@@ -38,3 +38,4 @@ The program is a description over `fs-module-picture` (rule 12): no code here, e
 - [ ] 21.12. Switch the paint program design to JPEG XL for pictures · Part of the draw-plan decisions.
 - [ ] 21.12. Windows smoke test for paint · Confirm the release caller builds the x86_64 installer and the smoke test starts it on Windows
 - [ ] 21.12. Paint program · Paint-like tasks go through PhotoCraft; named in the planned list
+- [ ] 22.12. Sample data: the picture module ships `picture.sample` (four works without images, branch c15/picture-samples at fs-module-picture); once the fixed source is in the forms registry (owner: forms; same card as fs-draw `drawing.sample`), replace the `[sample]` block here by `[[sample.set]]` sets pointing to it
