@@ -1,9 +1,9 @@
 # Checklist fs-paint
 
-The program is a description over `fs-module-picture` (rule 12): no code here, ever. Slice P1 = gallery and one picture, read only.
+The program is a description over the module `pictures` (repo `fs-module-picture`, renamed to `fs-module-pictures` by the owner; rule 12): no code here, ever. Slice P1 = gallery and one picture, read only.
 
 - [ ] Until the files adapter exists (fs-module-files stores bytes and returns a reference), works show without images: the gallery lists names and facts only (3d N1)
-- [ ] fs-module-picture has bodies, the catalog (`picture.list`, `picture.get`, forms `rows` and `single-record`) and samples, and is merged to main (c6, MB-2: now branch `unreviewed/pi1a-init`, interface commit becba199); then pin its tag in scaffold.toml
+- [ ] fs-module-picture has bodies, the catalog (`picture.list`, `picture.get`, forms `rows` and `single-record`) and samples, and is merged to main (c6, MB-2: the sheet word is `pictures` on branch `unreviewed/pictures-rename-1`; the body runs on the core object host); then pin its tag in scaffold.toml
 - [ ] Component `picture-view` (one raster picture, zoom, pan; needs the file bytes by reference): not built, no rev (owner: c4); name its rev in scaffold.toml
 - [ ] Forms/block catalog: register blocks `picture-view` and `list`, check P1 with `fs-starter --sample-data --picture` (owner: c2)
 - [ ] fs-blueprint catalog knows the module `picture` and the capability `picture` in `schema/capabilities.txt` (owner: c1; keys: c3)

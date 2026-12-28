@@ -12,11 +12,11 @@ categories = ["Graphics", "Photography"]
 summary = { en = "Pictures and photos", de = "Bilder und Fotos" }
 description = { en = "Look at your pictures and photos, one at a time or as a gallery.", de = "Eigene Bilder und Fotos ansehen, einzeln oder als Galerie." }
 
-# The pictures: module picture (repo fs-module-picture, c6 MB-2; until it is merged: branch unreviewed/pi1a-init, head becba199, interface commit only, bodies todo).
+# The pictures: module `pictures` (repo fs-module-picture until the owner renames it to fs-module-pictures; the sheet word is already `pictures`).
 # Capability keys planned (PI-1c): picture.create, picture.get, picture.list, picture.update, image.attach. Slice P1 uses picture.list and picture.get only.
 # Sample data: the module ships the samples; defined once there, never copied here (card).
 [[module]]
-name = "picture"
+name = "pictures"
 kind = "standard"
 version = "0.0.1"
 
@@ -28,7 +28,7 @@ version = "0.0.0"
 
 [[type]]
 name = "Picture"
-module = "picture"
+module = "pictures"
 
 [[frontend]]
 standard = "paint-gallery"
