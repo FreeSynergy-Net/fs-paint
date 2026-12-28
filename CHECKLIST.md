@@ -3,7 +3,7 @@
 The program is a description over the module `pictures` (repo `fs-module-picture`, renamed to `fs-module-pictures` by the owner; rule 12): no code here, ever. Slice P1 = gallery and one picture, read only.
 
 - [ ] Until the files adapter exists (fs-module-files stores bytes and returns a reference), works show without images: the gallery lists names and facts only (3d N1)
-- [ ] fs-module-picture has bodies, the catalog (`picture.list`, `picture.get`, forms `rows` and `single-record`) and samples, and is merged to main (c6, MB-2: the sheet word is `pictures` on branch `unreviewed/pictures-rename-1`; the body runs on the core object host); then pin its tag in scaffold.toml
+- [ ] fs-module-picture has bodies, the catalog (`pictures.list`, `pictures.get`, forms `rows` and `single-record`) and samples, and is merged to main (c6, MB-2: the sheet word is `pictures` on branch `unreviewed/pictures-rename-1`; the body runs on the core object host); then pin its tag in scaffold.toml
 - [ ] Component `picture-view` (one raster picture, zoom, pan; needs the file bytes by reference): not built, no rev (owner: c4); name its rev in scaffold.toml
 - [ ] Forms/block catalog: register blocks `picture-view` and `list`, check P1 with `fs-starter --sample-data --picture` (owner: c2)
 - [ ] fs-blueprint catalog knows the module `picture` and the capability `picture` in `schema/capabilities.txt` (owner: c1; keys: c3)
@@ -38,5 +38,5 @@ The program is a description over the module `pictures` (repo `fs-module-picture
 - [ ] 21.12. Switch the paint program design to JPEG XL for pictures · Part of the draw-plan decisions.
 - [ ] 21.12. Windows smoke test for paint · Confirm the release caller builds the x86_64 installer and the smoke test starts it on Windows
 - [ ] 21.12. Paint program · Paint-like tasks go through PhotoCraft; named in the planned list
-- [ ] 22.12. Sample data: the picture module ships `picture.sample` (four works without images, branch c15/picture-samples at fs-module-picture); once the fixed source is in the forms registry (owner: forms; same card as fs-draw `drawing.sample`), replace the `[sample]` block here by `[[sample.set]]` sets pointing to it
+- [ ] 22.12. Sample data: the picture module ships `pictures.sample` (four works without images, branch c15/picture-samples at fs-module-picture); once the fixed source is in the forms registry (owner: forms; same card as fs-draw `drawing.sample`), replace the `[sample]` block here by `[[sample.set]]` sets pointing to it
 - [x] 2026-12-22 The contract range of the forms is `picture@>=0.1.0, <0.3.0`: the old service served contract 0.1.0 and the sheet serves 0.2.0, so the earlier `<0.1.0` could never match either

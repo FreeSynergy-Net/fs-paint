@@ -1,6 +1,6 @@
 # forms description of the frontend "paint-gallery": the gallery of pictures and ONE picture shown read only.
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 15.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-draw/forms/D1-drawing.toml (MB-8).
-# Commands are the keys of the module picture: picture.list, picture.get (planned in its CHECKLIST PI-1c; the module has only its interface commit).
+# Commands are the keys of the module picture: pictures.list, pictures.get (planned in its CHECKLIST PI-1c; the module has only its interface commit).
 # Words are text objects in texts/ (en, de). Icon names never as files.
 # UNVERIFIED against the real block catalog (not run): the forms `rows` and `single-record` of the module picture do not exist yet; block "picture-view" is not built: cards in CHECKLIST.md.
 schema = 4
@@ -75,7 +75,7 @@ elem = "action:create"
 at = "block:pictures/empty"
 trigger = "activate"
 source = 1
-command = "picture.create"
+command = "pictures.create"
 
 [[view]]
 elem = "view:pictures"

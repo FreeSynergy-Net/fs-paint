@@ -13,7 +13,7 @@ summary = { en = "Pictures and photos", de = "Bilder und Fotos" }
 description = { en = "Look at your pictures and photos, one at a time or as a gallery.", de = "Eigene Bilder und Fotos ansehen, einzeln oder als Galerie." }
 
 # The pictures: module `pictures` (repo fs-module-picture until the owner renames it to fs-module-pictures; the sheet word is already `pictures`).
-# Capability keys planned (PI-1c): picture.create, picture.get, picture.list, picture.update, image.attach. Slice P1 uses picture.list and picture.get only.
+# Capability keys planned (PI-1c): pictures.create, pictures.get, pictures.list, pictures.update, image.attach. Slice P1 uses pictures.list and pictures.get only.
 # Sample data: the module ships the samples; defined once there, never copied here (card).
 [[module]]
 name = "pictures"
